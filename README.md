@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm Carl 👋
 
-<!--
-**cl-poehl/cl-poehl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Physician and ML engineer building and evaluating clinical AI. MD/PhD candidate at TU Dresden. I work on LLM safety, evaluation, and multi-agent decision support for medicine. I build the systems and tooling that show when they can be trusted.
 
-Here are some ideas to get you started:
+My focus: making clinical AI safe to deploy: calibration, selective prediction, abstention, and release-blocking evaluation gates, grounded in what "correct" actually means at the bedside.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm building here
+
+🧠 **[parkinson-subtype-predictor](https://github.com/cl-poehl/parkinson-subtype-predictor)**: calibrated ML models predicting Parkinson's progression subtype from clinical trajectories, shipped as an interactive app.
+
+🔍 **[cite-or-abstain](https://github.com/cl-poehl/cite-or-abstain)**: evaluation harness for clinical LLMs. Classifies outputs as cited / hedged / abstained, verifies citations against a source corpus, and scores a tunable safety metric. Built for CI and per-behavior-class regression.
+
+🩺 Foundation-model and multi-agent work for oncology tumor-board decision support (papers in preparation, Q3 2026).
+
+### More about me
+
+💼 [LinkedIn](https://linkedin.com/in/)
+
+🌿 [Healicus](https://healicus.com), an evidence-anchored natural-medicine reference I co-founded
+
+📫 clpoehl@gmail.com
+
+<sub>Interests: LLM safety · evaluation & red-teaming · medical foundation models · multi-agent systems</sub>
