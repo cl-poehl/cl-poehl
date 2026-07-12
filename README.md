@@ -1,6 +1,6 @@
 ## Hi, I'm Carl 👋
 
-Physician and ML engineer building and evaluating clinical AI. MD/PhD candidate at TU Dresden. I work on LLM safety, evaluation, and multi-agent decision support for medicine. I build the systems and tooling that show when they can be trusted.
+Final-year medical student and ML engineer building and evaluating clinical AI. MD/PhD candidate at TU Dresden. I work on LLM safety, evaluation, and multi-agent decision support for medicine. I build the systems and tooling that show when they can be trusted.
 
 My focus: making clinical AI safe to deploy: calibration, selective prediction, abstention, and release-blocking evaluation gates, grounded in what "correct" actually means at the bedside.
 
