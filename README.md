@@ -14,7 +14,7 @@ My focus: making clinical AI safe to deploy: calibration, selective prediction, 
 
 **[hf-titration-assistant](https://github.com/cl-poehl/hf-titration-assistant)**: explainable deterioration-risk scoring for hospital-at-home heart-failure care. FastAPI + SHAP backend, React/TypeScript dashboard, and a rule-based GDMT titration engine.
 
-🩺 Foundation-model and multi-agent work for oncology tumor-board decision support (papers in preparation, Q3 2026).
+Foundation-model and multi-agent work for oncology tumor-board decision support (papers in preparation, Q3 2026).
 
 ### More about me
 
